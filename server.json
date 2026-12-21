@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.edtool79-collab/polymarket-trade-check",
+  "title": "Polymarket Pre-Trade Check",
+  "description": "Free read-only Polymarket pre-trade check: real cost, slippage, fees and risks from the live book.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gethirepulse.xyz/polymarket-trade-check",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gethirepulse.xyz/mcp/polymarket"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/edtool79-collab/polymarket-trade-check",
+    "source": "github"
+  }
+}

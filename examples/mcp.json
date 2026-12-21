@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "polymarket-check": {
+      "url": "https://gethirepulse.xyz/mcp/polymarket"
+    }
+  }
+}
