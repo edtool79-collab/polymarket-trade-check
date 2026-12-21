@@ -1,0 +1,15 @@
+{
+  "name": "PolyCheck",
+  "plugins": ["@elizaos/plugin-mcp"],
+  "settings": {
+    "mcp": {
+      "servers": {
+        "polymarket-check": {
+          "type": "streamable-http",
+          "url": "https://gethirepulse.xyz/mcp/polymarket"
+        }
+      }
+    }
+  },
+  "system": "Before any Polymarket order, call trade_check and show the person status, total cost, slippage, fees and every high or block risk. If checked_at is older than 10 seconds, call trade_check again. Never give investment advice and never ask for private keys."
+}

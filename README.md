@@ -19,7 +19,11 @@ claude mcp add --transport http polymarket-check https://gethirepulse.xyz/mcp/po
 ```
 
 Cursor / Windsurf / any MCP client: see [examples/mcp.json](examples/mcp.json).
-Python agents (LangChain, OpenAI Agents SDK): see [examples/](examples/).
+Agent frameworks, ready to copy:
+- ElizaOS (via `@elizaos/plugin-mcp`): [examples/elizaos-character.json](examples/elizaos-character.json)
+- LangChain / LangGraph (via `langchain-mcp-adapters`): [examples/langchain_example.py](examples/langchain_example.py)
+- OpenAI Agents SDK: [examples/openai_agents_example.py](examples/openai_agents_example.py)
+- Plain HTTP: [examples/curl.sh](examples/curl.sh)
 
 ## Tools
 
